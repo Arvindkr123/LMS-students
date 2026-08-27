@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: rgb(73, 19, 198);
+}
+
+h1 {
+    font-family: monospace;
+    font-weight: 600;
+    text-transform: Caccaasdasdasdf;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(73, 19, 198);
+}
+
+p {
+    font-family: monospace;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: justify;
+    line-height: 1.5;
+    color: var(--primary-color);
+}
+
+#paper {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.container {
+    width: 1200px;
+    padding: 80px 0;
+    background-color: slategrey;
+    border-radius: 50px;
+    box-shadow: 7px 10px 20px rgb(73, 19, 198);
+    border-top: 10px double rgb(96, 5, 200);
+    margin: auto;
+}
